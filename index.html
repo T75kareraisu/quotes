@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: sans-serif; margin: 0; padding: 24px; text-align: center; }
+  .text { font-size: 1.3rem; line-height: 1.7; }
+  .src { margin-top: 12px; color: #888; font-size: .9rem; }
+  @media (prefers-color-scheme: dark) { body { background: #191919; color: #eee; } }
+</style>
+</head>
+<body>
+  <div class="text" id="t"></div>
+  <div class="src" id="s"></div>
+<script>
+  const quotes = [
+    { text: "千里の道も一歩から", source: "老子" },
+    { text: "為せば成る、為さねば成らぬ何事も", source: "上杉鷹山" },
+    // ここに追加していく
+  ];
+  const q = quotes[Math.floor(Math.random() * quotes.length)];
+  document.getElementById("t").textContent = "「" + q.text + "」";
+  document.getElementById("s").textContent = "― " + q.source;
+</script>
+</body>
+</html>
